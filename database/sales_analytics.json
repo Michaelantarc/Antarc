@@ -1,40 +1,10 @@
 {
-  "total_items_sold": 203058,
-  "total_revenue_yen": 705940746,
-  "average_price_yen": 3476.55,
+  "total_items_sold": 203282,
+  "total_revenue_yen": 706951074,
+  "average_price_yen": 3477.69,
   "highest_price_yen": 10000,
   "lowest_price_yen": 1000,
   "sample_top_items": [
-    {
-      "id": "m30446576403",
-      "name": "カーネイジ S.H.Figuarts",
-      "price": 10000
-    },
-    {
-      "id": "m29649899473",
-      "name": "ポケモン フィギュア 大量セット まとめ売り",
-      "price": 10000
-    },
-    {
-      "id": "2JGxCG4CeoG2CY8YcW2Wva",
-      "name": "【中古】フィギュア キリン 復刻版 「モンスターハンター」 カプコンフィギュアビルダー クリエイターズモデル",
-      "price": 10000
-    },
-    {
-      "id": "2JX3Y6TaZLxG9zNoc2hq3v",
-      "name": "WWII RAF パイロット Donald Moore 1/6フィギュア Elite Force パラシュート装備付き 箱あり",
-      "price": 10000
-    },
-    {
-      "id": "m14436699794",
-      "name": "一番くじ BLEACH ラストワン賞 更木剣八 E賞 メタルチャーム",
-      "price": 10000
-    },
-    {
-      "id": "m76657568361",
-      "name": "一番くじ トイ・ストーリー 一番くじ 3種セット D賞　G賞　K賞",
-      "price": 10000
-    },
     {
       "id": "m87481465726",
       "name": "ま*ぐ様 フィギュア",
@@ -103,6 +73,36 @@
     {
       "id": "m52089833181",
       "name": "Figuarts ZERO 河了貂 キングダム フィギュア",
+      "price": 10000
+    },
+    {
+      "id": "m99712675992",
+      "name": "Grandista グランディスタ 孫悟空 黒髪 ドラゴンボール　フィギュア",
+      "price": 10000
+    },
+    {
+      "id": "m82632729464",
+      "name": "僕のヒーローアカデミア 轟焦凍 フィギュア 5体セット",
+      "price": 10000
+    },
+    {
+      "id": "m91523388157",
+      "name": "SUPER BEST DX飛電ゼロワンドライバー LIMITED CLEAR",
+      "price": 10000
+    },
+    {
+      "id": "m79952143390",
+      "name": "コッツンタイム　開封のみ",
+      "price": 10000
+    },
+    {
+      "id": "m72638943193",
+      "name": "(値下げ交渉可)POP UP PARADE サイバーパンク レベッカ フィギュア",
+      "price": 10000
+    },
+    {
+      "id": "m64583788596",
+      "name": "一番くじ BLEACH 千年血戦篇 A賞 黒崎一護 MASTERLISE",
       "price": 10000
     }
   ]
