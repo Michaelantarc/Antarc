@@ -1,30 +1,10 @@
 {
-  "total_items_sold": 199759,
-  "total_revenue_yen": 695217225,
-  "average_price_yen": 3480.28,
+  "total_items_sold": 199805,
+  "total_revenue_yen": 695417347,
+  "average_price_yen": 3480.48,
   "highest_price_yen": 10000,
   "lowest_price_yen": 1000,
   "sample_top_items": [
-    {
-      "id": "m35943059741",
-      "name": "FREEing 閃乱カグラ　両備　バニーVer 1/4スケール",
-      "price": 10000
-    },
-    {
-      "id": "m73809157049",
-      "name": "ヒアンシー　ねんどろいど　特典付き",
-      "price": 10000
-    },
-    {
-      "id": "m42613245427",
-      "name": "S.H.Figuarts 孫悟空＆龍 40周年記念Edition開封品",
-      "price": 10000
-    },
-    {
-      "id": "m97893192097",
-      "name": "広島東洋カープ ボブルヘッド人形 中村奨成",
-      "price": 10000
-    },
     {
       "id": "2JXrHPnXGyonZ3oPCJNwtX",
       "name": "初音ミク×RODY　タイトーくじ　A賞＆LH賞 セット",
@@ -103,6 +83,26 @@
     {
       "id": "m29182857942",
       "name": "『ダンジョン飯』 ごちそうさまファリン(キメラ)",
+      "price": 10000
+    },
+    {
+      "id": "m24532051351",
+      "name": "鬼滅の刃 一番くじ フィギュア ラストワン賞 B賞 C賞 D賞 セット",
+      "price": 10000
+    },
+    {
+      "id": "m18154737290",
+      "name": "一番くじ ジョジョの奇妙な冒険 ラストワン賞 ヴィネガー・ドッピオ",
+      "price": 10000
+    },
+    {
+      "id": "m18306555707",
+      "name": "NARUTO フィギュア まとめ売り　10体",
+      "price": 10000
+    },
+    {
+      "id": "m87386948219",
+      "name": "ウルトラマンマンティガ　パワータイプ",
       "price": 10000
     }
   ]
