@@ -1,25 +1,25 @@
 # 📊 SG Figures — Mercado Mercari JP
 
-> **Última atualização:** 08/12/2026 às 18:41 UTC  
-> **Total de vendas catalogadas:** 199067 figuras em 60 dia(s) de histórico acumulado (Faixa: ¥1.000 a ¥10.000).
+> **Última atualização:** 09/12/2026 às 04:14 UTC  
+> **Total de vendas catalogadas:** 198997 figuras em 60 dia(s) de histórico acumulado (Faixa: ¥1.000 a ¥10.000).
 
 ## 🏆 Top 15 Personagens Mais Vendidos (Validados AniList)
 
 | Rank | Personagem | Unidades Vendidas |
 | :---: | :--- | :---: |
-| **#1** | **初音ミク** | 6130 vendas |
-| **#2** | **2種** | 4919 vendas |
-| **#3** | **HUNTER×HUNTER** | 4776 vendas |
-| **#4** | **2体** | 3703 vendas |
+| **#1** | **初音ミク** | 6127 vendas |
+| **#2** | **2種** | 4931 vendas |
+| **#3** | **HUNTER×HUNTER** | 4766 vendas |
+| **#4** | **2体** | 3696 vendas |
 | **#5** | **Cute** | 831 vendas |
-| **#6** | **原神** | 350 vendas |
-| **#7** | **ロゴ** | 296 vendas |
+| **#6** | **原神** | 345 vendas |
+| **#7** | **ロゴ** | 294 vendas |
 | **#8** | **猿飛アスマ** | 244 vendas |
 | **#9** | **シーサー** | 214 vendas |
-| **#10** | **すーぱーそに子** | 204 vendas |
+| **#10** | **すーぱーそに子** | 206 vendas |
 | **#11** | **カート** | 203 vendas |
-| **#12** | **竜王** | 176 vendas |
-| **#13** | **ナカヤマフェスタ** | 176 vendas |
+| **#12** | **ナカヤマフェスタ** | 183 vendas |
+| **#13** | **竜王** | 178 vendas |
 | **#14** | **最終** | 170 vendas |
 | **#15** | **凪誠士郎** | 165 vendas |
 
@@ -27,13 +27,13 @@
 
 | Rank | Anúncio da Figura | Unidades Vendidas |
 | :---: | :--- | :---: |
-| **#1** | 一番くじ ジョジョの奇妙な冒険 H LOGO de Collection 6部 | 657 vendas |
-| **#2** | 一番くじ ドラゴンボール C 孫悟空 | 558 vendas |
-| **#3** | ホロライブ ぬーどるストッパープラス 百鬼あやめ | 433 vendas |
-| **#4** | 初音ミク SNOW MIKU 2013ver. | 425 vendas |
-| **#5** | HUNTER×HUNTER Grandista クロロ＝ルシルフル | 393 vendas |
-| **#6** | HUNTER×HUNTER イルミ ぬーどるストッパー | 392 vendas |
-| **#7** | ゴジラ-0.0 怪獣咆哮撃 キングギドラ（2026） | 376 vendas |
-| **#8** | 劇場版 チェンソーマン GLITTER&GLAMOURSレゼ | 368 vendas |
-| **#9** | 予約 ヱヴァンゲリヲン新劇場版　FIGURIZMα　‐アスカ‐ | 363 vendas |
+| **#1** | 一番くじ ジョジョの奇妙な冒険 H LOGO de Collection 6部 | 658 vendas |
+| **#2** | ホロライブ ぬーどるストッパープラス 百鬼あやめ | 433 vendas |
+| **#3** | 一番くじ ドラゴンボールGT C 孫悟空 | 415 vendas |
+| **#4** | HUNTER×HUNTER イルミ ぬーどるストッパー | 396 vendas |
+| **#5** | HUNTER×HUNTER Grandista クロロ＝ルシルフル | 392 vendas |
+| **#6** | ゴジラ-0.0 怪獣咆哮撃 キングギドラ（2026） | 378 vendas |
+| **#7** | 劇場版 チェンソーマン GLITTER&GLAMOURSレゼ | 369 vendas |
+| **#8** | 予約 ヱヴァンゲリヲン新劇場版　FIGURIZMα　‐アスカ‐ | 367 vendas |
+| **#9** | 初音ミク SNOW MIKU  2012ver. 雪ミク | 326 vendas |
 | **#10** | ゴジラ-0.0 怪獣大咆哮 ゴジラ(2026) | 309 vendas |
