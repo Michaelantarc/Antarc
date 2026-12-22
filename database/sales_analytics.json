@@ -1,25 +1,10 @@
 {
-  "total_items_sold": 193053,
-  "total_revenue_yen": 677399473,
-  "average_price_yen": 3508.88,
+  "total_items_sold": 193270,
+  "total_revenue_yen": 677963956,
+  "average_price_yen": 3507.86,
   "highest_price_yen": 10000,
   "lowest_price_yen": 1000,
   "sample_top_items": [
-    {
-      "id": "m51874469428",
-      "name": "ヒロアカ　一番くじ　フィギュア　a b 緑谷出久　爆豪克己　制服",
-      "price": 10000
-    },
-    {
-      "id": "m55893798672",
-      "name": "一番くじ ドラゴンボールGT フィギュア c賞 d賞",
-      "price": 10000
-    },
-    {
-      "id": "m59137387273",
-      "name": "バカとテストと召喚獣　にいてんご 1BOX （12個入り）",
-      "price": 10000
-    },
     {
       "id": "m10724254547",
       "name": "【Fate/Grand Order】バーサーカー ランスロット フィギュア",
@@ -103,6 +88,21 @@
     {
       "id": "m79300445569",
       "name": "フリューTENITOL TALL ダンジョン飯 マルシル クラシカルメイドver",
+      "price": 10000
+    },
+    {
+      "id": "m93969619083",
+      "name": "【週末特価】一番くじ 鬼滅の刃～姉の仇～ A賞 胡蝶しのぶ",
+      "price": 10000
+    },
+    {
+      "id": "m29545972542",
+      "name": "一番くじ 桜蘭高校ホスト部 20th Anniversary A賞 フィギュア",
+      "price": 10000
+    },
+    {
+      "id": "m85152461886",
+      "name": "ポケモン　フィギュア　詰め合わせ　セット　100点以上",
       "price": 10000
     }
   ]
