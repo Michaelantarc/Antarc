@@ -1,23 +1,23 @@
 # 📊 SG Figures — Mercado Mercari JP
 
-> **Última atualização:** 30/12/2026 às 14:31 UTC  
-> **Total de vendas catalogadas:** 196462 figuras em 60 dia(s) de histórico acumulado (Faixa: ¥1.000 a ¥10.000).
+> **Última atualização:** 31/12/2026 às 00:28 UTC  
+> **Total de vendas catalogadas:** 195138 figuras em 60 dia(s) de histórico acumulado (Faixa: ¥1.000 a ¥10.000).
 
 ## 🏆 Top 15 Personagens Mais Vendidos (Validados AniList)
 
 | Rank | Personagem | Unidades Vendidas |
 | :---: | :--- | :---: |
-| **#1** | **初音ミク** | 5970 vendas |
-| **#2** | **HUNTER×HUNTER** | 5174 vendas |
-| **#3** | **2種** | 4949 vendas |
-| **#4** | **2体** | 3757 vendas |
+| **#1** | **初音ミク** | 5925 vendas |
+| **#2** | **HUNTER×HUNTER** | 5151 vendas |
+| **#3** | **2種** | 4937 vendas |
+| **#4** | **2体** | 3755 vendas |
 | **#5** | **Cute** | 982 vendas |
-| **#6** | **ロゴ** | 489 vendas |
-| **#7** | **ヘルム** | 312 vendas |
-| **#8** | **すーぱーそに子** | 289 vendas |
-| **#9** | **原神** | 272 vendas |
-| **#10** | **竜王** | 239 vendas |
-| **#11** | **GREEN** | 229 vendas |
+| **#6** | **ロゴ** | 490 vendas |
+| **#7** | **ヘルム** | 313 vendas |
+| **#8** | **すーぱーそに子** | 286 vendas |
+| **#9** | **原神** | 268 vendas |
+| **#10** | **竜王** | 238 vendas |
+| **#11** | **GREEN** | 228 vendas |
 | **#12** | **カート** | 221 vendas |
 | **#13** | **猿飛アスマ** | 205 vendas |
 | **#14** | **キャミィ** | 168 vendas |
@@ -27,13 +27,13 @@
 
 | Rank | Anúncio da Figura | Unidades Vendidas |
 | :---: | :--- | :---: |
-| **#1** | 一番くじ ジョジョの奇妙な冒険 H LOGO de Collection 2部 | 717 vendas |
-| **#2** | HUNTER×HUNTER Grandista ゴン | 636 vendas |
-| **#3** | ゴジラ-0.0 怪獣咆哮撃 キングギドラ（2026） | 501 vendas |
-| **#4** | 初音ミク SNOW MIKU 2015ver. | 480 vendas |
+| **#1** | 一番くじ ジョジョの奇妙な冒険 H LOGO de Collection 2部 | 720 vendas |
+| **#2** | HUNTER×HUNTER Grandista キルア | 564 vendas |
+| **#3** | ゴジラ-0.0 怪獣咆哮撃 キングギドラ（2026） | 497 vendas |
+| **#4** | 初音ミク SNOW MIKU 2015ver. | 475 vendas |
 | **#5** | 予約 ヱヴァンゲリヲン新劇場版　FIGURIZMα　‐アスカ‐ | 465 vendas |
-| **#6** | ちいかわ　エニマイくじ　A　 ジオラマ | 435 vendas |
-| **#7** | ジョジョの奇妙な冒険 コンティニュー矢印ライト | 386 vendas |
-| **#8** | 一番くじ トイ・ストーリー B さあ行くぞ！トコトコ | 384 vendas |
+| **#6** | ジョジョの奇妙な冒険 コンティニュー矢印ライト | 389 vendas |
+| **#7** | 一番くじ トイ・ストーリー B さあ行くぞ！トコトコ | 385 vendas |
+| **#8** | ちいかわ エニマイくじ①ジオラマ | 380 vendas |
 | **#9** | ストリートファイター6 FIGURIZMα リュウ | 339 vendas |
 | **#10** | NARUTO Noir Edge Collectionナルト イタチ 2体 | 325 vendas |
